@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3 uid="uid://du6qfl2l50h35"]
+
+[ext_resource type="Texture2D" uid="uid://coupv56lifv3" path="res://Moebius_Don_Quixote.jpeg" id="1_wtcfe"]
+
+[sub_resource type="GDScript" id="GDScript_wtcfe"]
+resource_name = "windmillScript"
+script/source = "extends Polygon2D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	rotation += 1.0 * delta
+"
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(511, 313)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_wtcfe")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+position = Vector2(509, 317)
+scale = Vector2(0.7728459, 0.7738589)
+offset = Vector2(-442.52026, -217.09381)
+polygon = PackedVector2Array(844, 466, 959, 471, 1071, 465, 1072, 412, 1066, 350, 1026, 314, 1006, 214, 996, 162, 1126, 297, 1155, 261, 997, 145, 1173, 42, 1126, -11, 972, 132, 867, 0, 824, 37, 954, 144, 790, 248, 825, 282, 941, 168, 928, 214, 896, 298, 858, 335, 829, 426)
+script = SubResource("GDScript_wtcfe")
